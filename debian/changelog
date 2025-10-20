@@ -1,0 +1,5 @@
+rpi-cloud-init-mods (1:20251020) trixie; urgency=medium
+
+  * Initial release
+
+ -- Paul Oberosler <paul.oberosler@raspberrypi.com>  Mon, 20 Oct 2025 10:46:23 +0100

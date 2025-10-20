@@ -1,0 +1,20 @@
+Package: rpi-cloudinit-mods
+Version: 1:20251020
+Architecture: all
+Maintainer: Paul Oberosler <paul.oberosler@raspberrypi.com>
+Installed-Size: 17
+Depends: cloud-init, netplan.io (>= 1.1.2-7)
+Section: admin
+Priority: optional
+Homepage: https://github.com/RPi-Distro/rpi-cloudinit-mods
+Description: Cloud-init and netplan configuration for Raspberry Pi OS
+ This package provides vendor defaults for cloud-init and netplan used by
+ Raspberry Pi OS images. It allows updating these configurations via APT
+ without rebuilding the base image and makes it easy to remove them by
+ uninstalling the package.
+ .
+ Installed files:
+  * /usr/lib/netplan/00-network-manager-all.yaml
+    - sets NetworkManager as the netplan renderer.
+  * /etc/cloud/cloud.cfg.d/99-raspberrypi.cfg
+    - Raspberry Pi–specific cloud-init configuration
