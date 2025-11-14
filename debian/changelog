@@ -1,3 +1,10 @@
+rpi-cloud-init-mods (1:20251114) trixie; urgency=medium
+
+  [ Tom Dewey ]
+  * systemd: Override StandardOutput logging to just the journal
+
+ -- Serge Schneider <serge@raspberrypi.com>  Fri, 14 Nov 2025 16:54:29 +0000
+
 rpi-cloud-init-mods (1:20251020) trixie; urgency=medium
 
   * Initial release
